@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="page">
+        <section class="player" aria-label="Music player">
+            <header class="top">
+                <div class="now">Now Playing</div>
+                <button class="pill" type="button" aria-label="Queue">≡</button>
+            </header>
+
+            <div class="cover" aria-hidden="true">
+                <img src="kaththi.jpg" alt="Album cover">
+            </div>
+
+            <div class="meta">
+                <h1 class="title">Aathi</h1>
+                <div class="artist">Anirudh Ravichandran</div>
+            </div>
+
+            <div class="progress" aria-label="Playback progress">
+                <input class="seek" type="range" min="0" max="242" value="98" aria-label="Seek">
+                <div class="time">
+                    <span>1:38</span>
+                    <span>4:02</span>
+                </div>
+            </div>
+
+            <div class="controls" aria-label="Controls">
+                <button class="btn" type="button" aria-label="Previous">⏮</button>
+                <button class="btn btn--primary" type="button" aria-label="Play">▶</button>
+                <button class="btn" type="button" aria-label="Next">⏭</button>
+            </div>
+
+            <footer class="bottom" aria-label="Extra controls">
+                <button class="icon" type="button" aria-label="Shuffle">🔀</button>
+                <div class="volume">
+                    <span class="vol-label" aria-hidden="true">🔊</span>
+                    <input class="vol" type="range" min="0" max="100" value="70" aria-label="Volume">
+                </div>
+                <button class="icon" type="button" aria-label="Repeat">🔁</button>
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
